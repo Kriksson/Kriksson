@@ -355,56 +355,12 @@
 </h2>
 
 <p>
-<a href="https://github.com/Kriksson/item-bro">
-  <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/item-bro-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/item-bro.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/item-bro-mobile.svg">
-  <img src="assets/profile/motion/projects/item-bro.svg" alt="ItemBro — Площадка для игровых предметов и цифровых услуг. Заказы, внутренний баланс, отзывы и чат." width="100%">
-</picture>
-</a>
-</p>
-
-<p>
-<a href="https://github.com/Kriksson/QA_Item_Bro">
-  <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/QA_Item_Bro-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/QA_Item_Bro.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/QA_Item_Bro-mobile.svg">
-  <img src="assets/profile/motion/projects/QA_Item_Bro.svg" alt="QA ItemBro — UI- и API-автотесты ItemBro. Регистрация, сессии, CSRF, категории и объявления." width="100%">
-</picture>
-</a>
-</p>
-
-<p>
-<a href="https://github.com/Kriksson/javaLearnAI">
-  <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/javaLearnAI-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/javaLearnAI.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/javaLearnAI-mobile.svg">
-  <img src="assets/profile/motion/projects/javaLearnAI.svg" alt="javaLearnAI — Практика Java Backend: от первых классов до Kafka. Повторы обработки и DLT." width="100%">
-</picture>
-</a>
-</p>
-
-<p>
 <a href="https://github.com/Kriksson/mcskill-helper-forge">
   <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/mcskill-helper-forge-mobile.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/mcskill-helper-forge.svg">
   <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/mcskill-helper-forge-mobile.svg">
   <img src="assets/profile/motion/projects/mcskill-helper-forge.svg" alt="MCSkill Helper — Инструменты модератора для Minecraft. Проверка чанков, лимитов блоков и домов игроков." width="100%">
-</picture>
-</a>
-</p>
-
-<p>
-<a href="https://github.com/Kriksson/QA_Learn">
-  <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/QA_Learn-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/QA_Learn.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/QA_Learn-mobile.svg">
-  <img src="assets/profile/motion/projects/QA_Learn.svg" alt="QA_Learn — UI-, API- и интеграционные тесты с PostgreSQL. Testcontainers, Hibernate, Jenkins и Allure." width="100%">
 </picture>
 </a>
 </p>
