@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190" role="img" aria-labelledby="title">
+  <title id="title">IAssistant — голосовой ассистент для собеседований</title>
+  <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 0H26M0 0V26" fill="none" stroke="#354a42" stroke-width="1"/></pattern></defs>
+  <rect width="1120" height="190" fill="#131a1f"/><rect x="744" width="376" height="190" fill="#131a1f"/><rect x="744" width="376" height="190" fill="url(#grid)"/>
+  <path d="M744 0v190" stroke="#a9b8b3"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="50" y="87" fill="#e6ecea" font-size="54" font-weight="720" letter-spacing="-1">IAssistant</text><text x="52" y="137" fill="#8ed6ad" font-size="25">Проект разрабатывается :)</text></g>
+  <g transform="translate(160 18) scale(.82)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <style>.wave{stroke-dasharray:3 7;animation:signal 1.8s linear infinite}.live{transform-box:fill-box;transform-origin:center;animation:pulse 1.3s ease-in-out infinite alternate}@keyframes signal{to{stroke-dashoffset:-40}}@keyframes pulse{to{opacity:.42;transform:scale(.82)}}@media(prefers-reduced-motion:reduce){.wave,.live{animation:none}}</style>
+    <rect x="804" y="28" width="224" height="130" rx="5" fill="#182127" stroke="#a9b8b3" stroke-width="2.4"/><path d="M804 49h224M820 39h1m12 0h1m12 0h1" stroke="#a9b8b3" stroke-width="2.4"/>
+    <path d="M891 69a17 17 0 0 1 34 0v17a17 17 0 0 1-34 0zM883 84v3a25 25 0 0 0 50 0v-3m-25 28v16m-17 0h34" stroke="#8ed6ad" stroke-width="3" class="live"/>
+    <path d="M950 88h10l6-14 10 29 9-21 8 13h8m0-7h9" stroke="#e6ecea" stroke-width="2.6" class="wave"/>
+    <path d="M847 136h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4m9 0h4" stroke="#354a42" stroke-width="2"/>
+    <circle cx="1012" cy="39" r="3" fill="#8ed6ad"/>
+  </g>
+</svg>

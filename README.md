@@ -377,12 +377,12 @@
 </p>
 
 <p>
-<a href="https://github.com/Kriksson/dtv-bot">
+<a href="https://github.com/Kriksson/interview-assistant">
   <picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/dtv-bot-mobile.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/dtv-bot.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/dtv-bot-mobile.svg">
-  <img src="assets/profile/motion/projects/dtv-bot.svg" alt="DTV-BOT — Публикации в Telegram без лишних действий. Каналы, шаблоны, проверка подписки и Mini App." width="100%">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/projects/IAssistant-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/projects/IAssistant.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/motion/projects/IAssistant-mobile.svg">
+  <img src="assets/profile/motion/projects/IAssistant.svg" alt="IAssistant — Проект разрабатывается :)" width="100%">
 </picture>
 </a>
 </p>

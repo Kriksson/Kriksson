@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" role="img" aria-labelledby="title">
+  <title id="title">IAssistant — голосовой ассистент для собеседований</title>
+  <defs><pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M0 0H26M0 0V26" fill="none" stroke="#354a42" stroke-width="1"/></pattern></defs>
+  <rect width="640" height="180" fill="#131a1f"/><rect x="430" width="210" height="180" fill="#131a1f"/><rect x="430" width="210" height="180" fill="url(#grid)"/>
+  <path d="M430 0v180" stroke="#a9b8b3"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><text x="28" y="72" fill="#e6ecea" font-size="35" font-weight="720" letter-spacing="-1">IAssistant</text><text x="30" y="115" fill="#8ed6ad" font-size="17">Проект разрабатывается :)</text></g>
+  <g transform="translate(0 0) scale(.59)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="754" y="25" width="194" height="130" rx="5" fill="#182127" stroke="#a9b8b3" stroke-width="2.4"/><path d="M754 47h194M770 36h1m12 0h1m12 0h1" stroke="#a9b8b3" stroke-width="2.4"/>
+    <path d="M827 66a15 15 0 0 1 30 0v16a15 15 0 0 1-30 0zM820 81v3a22 22 0 0 0 44 0v-3m-22 25v15m-15 0h30" stroke="#8ed6ad" stroke-width="3"/>
+    <path d="M875 83h8l6-12 9 25 8-18 7 11h7" stroke="#e6ecea" stroke-width="2.6"/><circle cx="930" cy="36" r="3" fill="#8ed6ad"/>
+  </g>
+</svg>
